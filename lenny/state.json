@@ -1,0 +1,15 @@
+{
+  "episode": 1,
+  "bankroll_eur": 3.12,
+  "life_level": 0,
+  "open_bet": null,
+  "results": [],
+  "episodes": [
+    {
+      "episode": 1,
+      "type": "pilot",
+      "created_at": "2026-11-28T12:55:39.220083+00:00",
+      "bankroll_after_eur": 3.12
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "episode": 1,
+  "type": "pilot",
+  "date": "2026-11-28",
+  "brief": {
+    "episode": 1,
+    "created_at": "2026-11-28T12:55:39.220083+00:00",
+    "bankroll_before_eur": 3.12,
+    "mood": "hungry",
+    "character": {
+      "name": "Lenny Zero",
+      "higgsfield_sheet_job_id": "d7ae9407-2600-41cd-bfe0-be54744abb04",
+      "elevenlabs_voice_id": "TyEmQqWqH0XsPfoD8663",
+      "language": "en",
+      "accent": "light German accent"
+    },
+    "type": "pilot",
+    "bankroll_after_eur": 3.12,
+    "note": "rock bottom: bare flat, 3.12 EUR in the account, no plan. No app, no betting yet.",
+    "life_stage_before": {
+      "min_eur": 0,
+      "name": "rock bottom",
+      "home": "mattress on the floor of a bare flat, peeling wallpaper",
+      "transport": "on foot, broken bike",
+      "outfit": "worn grey hoodie",
+      "food": "instant noodles",
+      "social": "alone, mum calls",
+      "level": 0
+    },
+    "life_stage": {
+      "min_eur": 0,
+      "name": "rock bottom",
+      "home": "mattress on the floor of a bare flat, peeling wallpaper",
+      "transport": "on foot, broken bike",
+      "outfit": "worn grey hoodie",
+      "food": "instant noodles",
+      "social": "alone, mum calls",
+      "level": 0
+    },
+    "life_change": "same"
+  },
+  "script": "Guys, I've got exactly three euros twelve in my bank account. Mattress on the floor, noodles for dinner. But one year from now? VIP box.",
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "TyEmQqWqH0XsPfoD8663",
+    "model": "eleven_v4",
+    "flow_id": "udih0DKxCBL7yJsQPtC7",
+    "duration_s": 9.36,
+    "higgsfield_media_id": "b7074474-91c2-49b6-8c4c-9813cc609b17"
+  },
+  "video": {
+    "provider": "higgsfield",
+    "model": "seedance_2_0_mini",
+    "job_id": "b6b9bb71-8cdd-4570-bda1-7d34f3b728fb",
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261128_125623_b6b9bb71-8cdd-4570-bda1-7d34f3b728fb.mp4",
+    "duration_s": 10,
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "credits": 10,
+    "project_id": "cec390f3-3060-417b-9e12-db7fffbcbfd2"
+  },
+  "caption": "Day 1: three euros twelve, one mattress, one plan.\nLet's see how far this goes. goaliq.de\n#LennyZero #Bundesliga #AIinfluencer\nAI fiction · 18+ · not betting advice",
+  "approved_by_user": true
+}
