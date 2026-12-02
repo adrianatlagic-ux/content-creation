@@ -1,0 +1,63 @@
+{
+  "episode": 2,
+  "type": "discovery",
+  "date": "2026-12-02",
+  "brief": {
+    "episode": 2,
+    "created_at": "2026-12-02T09:32:56.013543+00:00",
+    "bankroll_before_eur": 3.12,
+    "mood": "hungry",
+    "character": {
+      "name": "Lenny Zero",
+      "higgsfield_sheet_job_id": "d7ae9407-2600-41cd-bfe0-be54744abb04",
+      "elevenlabs_voice_id": "TyEmQqWqH0XsPfoD8663",
+      "language": "en",
+      "accent": "light German accent"
+    },
+    "type": "discovery",
+    "bankroll_after_eur": 50.0,
+    "note": "his mate is right again and again with the GoalIQ app; Lenny sells his console for a starting stake and will follow GoalIQ from the next matchday",
+    "life_stage_before": {
+      "min_eur": 0,
+      "name": "rock bottom",
+      "home": "mattress on the floor of a bare flat, peeling wallpaper",
+      "transport": "on foot, broken bike",
+      "outfit": "worn grey hoodie",
+      "food": "instant noodles",
+      "social": "alone, mum calls",
+      "level": 0
+    },
+    "life_stage": {
+      "min_eur": 40,
+      "name": "getting by",
+      "home": "small tidy flatshare room",
+      "transport": "bus and tram",
+      "outfit": "clean hoodie, new sneakers",
+      "food": "doner kebab",
+      "social": "his best mate",
+      "level": 1
+    },
+    "life_change": "up"
+  },
+  "script": "Sold my console this morning. Fifty euros, new sneakers, doner with my mate. He keeps being right with GoalIQ. Next matchday, I'm following.",
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "TyEmQqWqH0XsPfoD8663",
+    "model": "eleven_v4",
+    "flow_id": "z8poCtzSAzui4QLMxGPY",
+    "duration_s": 9.36,
+    "higgsfield_media_id": "abafa944-7d99-4650-8a4c-60a125ac3def"
+  },
+  "video": {
+    "provider": "higgsfield",
+    "model": "seedance_2_0_mini",
+    "job_id": "26ad0301-f7dd-4ba0-89a2-b02ab62b119d",
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261202_093338_26ad0301-f7dd-4ba0-89a2-b02ab62b119d.mp4",
+    "duration_s": 10,
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "credits": 10,
+    "project_id": "cec390f3-3060-417b-9e12-db7fffbcbfd2"
+  },
+  "caption": "Sold the console. Kept the sneakers. 🥙\n#LennyZero – first stake in, his mate's app is the plan. goaliq.de\n#Bundesliga #AIinfluencer\nAI fiction · 18+ · not betting advice"
+}

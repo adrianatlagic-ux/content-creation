@@ -6,6 +6,19 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 002 – Discovery – 02.12.2026
+
+Lenny verkauft die Konsole, neue Sneaker, Döner mit dem besten Kumpel.
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261202_093338_26ad0301-f7dd-4ba0-89a2-b02ab62b119d.mp4)
+
+```text
+Sold the console. Kept the sneakers. 🥙
+#LennyZero – first stake in, his mate's app is the plan. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
 ## Folge 001 – Pilot – 28.11.2026
 
 Lenny ganz unten: Matratze, 3,12 €, Nudeln. Vom Nutzer freigegeben.
