@@ -36,5 +36,9 @@ Höchstens ein Videoversuch, nie automatisch wiederholen.
 
 1. ElevenLabs-Connector mit vollen Rechten verbinden und die Stimme designen;
    die `voice_id` kommt in `lenny/config.json` → `character.elevenlabs_voice_id`.
-2. Die Lenny-Änderungen in den Standard-Branch von `content-creation` übernehmen
-   (der Pull Request), denn die Routine klont den Standard-Branch.
+2. Die Lenny-Änderungen einmalig in den Standard-Branch von `content-creation`
+   übernehmen (der Pull Request), denn die Routine klont den Standard-Branch.
+
+Ihren Fortschritt (`state.json`, `FOLGEN.md`, `episodes/`) speichert die Routine
+selbst auf dem festen Branch `claude/lenny-state`. Dafür ist nie ein Merge nötig;
+die fertigen Folgen stehen dort in `lenny/FOLGEN.md`.

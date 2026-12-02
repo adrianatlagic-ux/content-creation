@@ -7,6 +7,22 @@ accent). `lenny/lenny.py` decides the story from GoalIQ's real logs (read from a
 checkout of `adrianatlagic-ux/football-prediction`); you write and produce it.
 Concept: `lenny/KONZEPT.md`. Settings and IDs: `lenny/config.json`.
 
+## 0. Load the saved state (the routine has no memory)
+
+The routine's progress lives on the fixed branch `claude/lenny-state`, so nobody
+has to merge anything. Run this first:
+
+```bash
+git fetch origin
+DEFAULT=$(git symbolic-ref --short refs/remotes/origin/HEAD | sed 's#^origin/##')
+if git ls-remote --exit-code --heads origin claude/lenny-state >/dev/null 2>&1; then
+  git checkout -B claude/lenny-state origin/claude/lenny-state
+  git merge --no-edit -X ours "origin/$DEFAULT"   # pick up code changes, keep saved state
+else
+  git checkout -B claude/lenny-state "origin/$DEFAULT"
+fi
+```
+
 ## 1. Ask the bot
 
 ```bash
@@ -75,6 +91,7 @@ Hard rules:
 - Prepend the episode to `lenny/FOLGEN.md`: `## Folge NNN – <type> – <date>`, the video link,
   the caption in a ```text block, so the user only has to download and copy.
 - `python3 lenny/lenny.py commit /tmp/lenny-brief.json`
-- `git add lenny && git commit -m "Lenny Folge NNN" && git push` to the current branch.
+- `git add lenny && git commit -m "Lenny Folge NNN" && git push origin claude/lenny-state`.
+  Never open a pull request and never push anywhere else.
 - Final message: episode number and type, video link, caption, credits left; remind to switch on
   Instagram's AI label when posting.
