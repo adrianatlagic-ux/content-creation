@@ -6,6 +6,19 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 003 – Preview – 03.12.2026
+
+Samstagabend mit Döner und bestem Kumpel; Lenny ist mit Einzel und 2er-Kombi auf Bundesliga Spieltag 12 dabei.
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261203_093352_8e06c4d5-6637-41a9-b7ec-040b21f8d348.mp4)
+
+```text
+Saturday night, doner, best mate. 🥙⚽
+#LennyZero – in with a single and a 2-fold on Bundesliga Spieltag 12. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
 ## Folge 002 – Discovery – 02.12.2026
 
 Lenny verkauft die Konsole, neue Sneaker, Döner mit dem besten Kumpel.

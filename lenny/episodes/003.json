@@ -1,0 +1,79 @@
+{
+  "episode": 3,
+  "type": "preview",
+  "date": "2026-12-03",
+  "brief": {
+    "episode": 3,
+    "created_at": "2026-12-03T09:33:19.065731+00:00",
+    "bankroll_before_eur": 50.0,
+    "mood": "hungry",
+    "character": {
+      "name": "Lenny Zero",
+      "higgsfield_sheet_job_id": "d7ae9407-2600-41cd-bfe0-be54744abb04",
+      "elevenlabs_voice_id": "TyEmQqWqH0XsPfoD8663",
+      "language": "en",
+      "accent": "light German accent"
+    },
+    "type": "preview",
+    "bankroll_after_eur": 50.0,
+    "matchday": {
+      "id": "bl:Spieltag 12:2026-12-05",
+      "label": "Bundesliga Spieltag 12",
+      "start": "2026-12-05T21:00:00+01:00",
+      "end": "2026-12-05T21:00:00+01:00",
+      "single_stake_eur": 15.0,
+      "combo_stake_eur": 10.0
+    },
+    "big_games": [
+      {
+        "home_team": "Augsburg",
+        "away_team": "1. FC Köln",
+        "kickoff": "2026-12-05T21:00:00+01:00"
+      },
+      {
+        "home_team": "Bayer Leverkusen",
+        "away_team": "Borussia Mönchengladbach",
+        "kickoff": "2026-12-05T21:00:00+01:00"
+      },
+      {
+        "home_team": "Bayern Munich",
+        "away_team": "SC Paderborn",
+        "kickoff": "2026-12-05T21:00:00+01:00"
+      },
+      {
+        "home_team": "Eintracht Frankfurt",
+        "away_team": "Werder Bremen",
+        "kickoff": "2026-12-05T21:00:00+01:00"
+      }
+    ],
+    "note": "Lenny is in with a single and a 2-fold combo on GoalIQ's tips. The tips appear in the app shortly before kickoff: do not name or invent them.",
+    "life_stage_before": {
+      "min_eur": 40,
+      "name": "getting by",
+      "home": "small tidy flatshare room",
+      "transport": "bus and tram",
+      "outfit": "clean hoodie, new sneakers",
+      "food": "doner kebab",
+      "social": "his best mate",
+      "level": 1
+    },
+    "life_stage": {
+      "min_eur": 40,
+      "name": "getting by",
+      "home": "small tidy flatshare room",
+      "transport": "bus and tram",
+      "outfit": "clean hoodie, new sneakers",
+      "food": "doner kebab",
+      "social": "his best mate",
+      "level": 1
+    },
+    "life_change": "same"
+  },
+  "script": "Saturday night, Bundesliga Spieltag 12. Doner in hand, mate on the sofa. I'm in with a single and a two-fold from GoalIQ. Let's see what happens.",
+  "audio_url": "https://elevenlabsusercontent.com/database/workspace/22050485e5fb437bb71d3dc9359ece3b/content_generation/L7G0X12ylc6PnNgPoL8T/MxLH4j84NxAeiIn1PBVp/content.mp3",
+  "higgsfield_audio_media_id": "9d277d76-bde6-4668-bd0f-008dfcb212ec",
+  "video_job_id": "8e06c4d5-6637-41a9-b7ec-040b21f8d348",
+  "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261203_093352_8e06c4d5-6637-41a9-b7ec-040b21f8d348.mp4",
+  "credits_higgsfield": 10,
+  "caption": "Saturday night, doner, best mate. 🥙⚽\n#LennyZero – in with a single and a 2-fold on Bundesliga Spieltag 12. goaliq.de\n#Bundesliga #AIinfluencer\nAI fiction · 18+ · not betting advice"
+}
