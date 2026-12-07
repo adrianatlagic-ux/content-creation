@@ -1,0 +1,67 @@
+{
+  "episode": 4,
+  "created_at": "2026-12-07T09:33:03.139568+00:00",
+  "bankroll_before_eur": 50.0,
+  "mood": "hungry",
+  "character": {
+    "name": "Lenny Zero",
+    "higgsfield_sheet_job_id": "d7ae9407-2600-41cd-bfe0-be54744abb04",
+    "elevenlabs_voice_id": "TyEmQqWqH0XsPfoD8663",
+    "language": "en",
+    "accent": "light German accent"
+  },
+  "type": "result",
+  "matchday": {
+    "id": "bl:Spieltag 12:2026-12-05",
+    "label": "Bundesliga Spieltag 12",
+    "start": "2026-12-05T21:00:00+01:00",
+    "end": "2026-12-05T21:00:00+01:00",
+    "single_stake_eur": 15.0,
+    "combo_stake_eur": 10.0
+  },
+  "bets": [
+    {
+      "kind": "single",
+      "match": "Eintracht Frankfurt - Werder Bremen",
+      "tip_text": "Eintracht Frankfurt to win",
+      "score": "2-1",
+      "odds": 2.12,
+      "stake_eur": 15.0,
+      "outcome": "win",
+      "profit_eur": 16.8
+    }
+  ],
+  "profit_eur": 16.8,
+  "outcome": "win",
+  "bankroll_after_eur": 66.8,
+  "mood_after": "rising",
+  "life_stage_before": {
+    "min_eur": 40,
+    "name": "getting by",
+    "home": "small tidy flatshare room",
+    "transport": "bus and tram",
+    "outfit": "clean hoodie, new sneakers",
+    "food": "doner kebab",
+    "social": "his best mate",
+    "level": 1
+  },
+  "life_stage": {
+    "min_eur": 40,
+    "name": "getting by",
+    "home": "small tidy flatshare room",
+    "transport": "bus and tram",
+    "outfit": "clean hoodie, new sneakers",
+    "food": "doner kebab",
+    "social": "his best mate",
+    "level": 1
+  },
+  "life_change": "same",
+  "script": "Frankfurt won two-one. My single came in. Doner with my best mate tonight, extra sauce. Small room, small life, but it's finally moving.",
+  "audio_url": "https://elevenlabsusercontent.com/database/workspace/22050485e5fb437bb71d3dc9359ece3b/content_generation/ubcWA6KiLA844J8sPgtn/37636qSxWQXHqkjD6qCo/content.mp3",
+  "video_job_id": "b61f7bf1-ffd5-44f6-9bee-48d45203f9bc",
+  "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261207_093338_b61f7bf1-ffd5-44f6-9bee-48d45203f9bc.mp4",
+  "credits": {
+    "video": 10,
+    "elevenlabs": 136
+  }
+}

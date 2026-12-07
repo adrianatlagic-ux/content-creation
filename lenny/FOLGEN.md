@@ -6,6 +6,19 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 004 – Result – 07.12.2026
+
+Frankfurt gewinnt 2-1, Lenny's Einzel geht auf (+16,80 EUR); Döner mit dem besten Kumpel.
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261207_093338_b61f7bf1-ffd5-44f6-9bee-48d45203f9bc.mp4)
+
+```text
+Frankfurt won. The single came in. 🥙⚽
+#LennyZero – small room, small life, but it's moving. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
 ## Folge 003 – Preview – 03.12.2026
 
 Samstagabend mit Döner und bestem Kumpel; Lenny ist mit Einzel und 2er-Kombi auf Bundesliga Spieltag 12 dabei.

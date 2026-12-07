@@ -1,16 +1,15 @@
 {
-  "episode": 3,
-  "bankroll_eur": 50.0,
+  "episode": 4,
+  "bankroll_eur": 66.8,
   "life_level": 1,
-  "open_bet": {
-    "id": "bl:Spieltag 12:2026-12-05",
-    "label": "Bundesliga Spieltag 12",
-    "start": "2026-12-05T21:00:00+01:00",
-    "end": "2026-12-05T21:00:00+01:00",
-    "single_stake_eur": 15.0,
-    "combo_stake_eur": 10.0
-  },
-  "results": [],
+  "open_bet": null,
+  "results": [
+    {
+      "matchday": "bl:Spieltag 12:2026-12-05",
+      "outcome": "win",
+      "profit_eur": 16.8
+    }
+  ],
   "episodes": [
     {
       "episode": 1,
@@ -29,6 +28,20 @@
       "type": "preview",
       "created_at": "2026-12-03T09:33:19.065731+00:00",
       "bankroll_after_eur": 50.0,
+      "matchday": {
+        "id": "bl:Spieltag 12:2026-12-05",
+        "label": "Bundesliga Spieltag 12",
+        "start": "2026-12-05T21:00:00+01:00",
+        "end": "2026-12-05T21:00:00+01:00",
+        "single_stake_eur": 15.0,
+        "combo_stake_eur": 10.0
+      }
+    },
+    {
+      "episode": 4,
+      "type": "result",
+      "created_at": "2026-12-07T09:33:03.139568+00:00",
+      "bankroll_after_eur": 66.8,
       "matchday": {
         "id": "bl:Spieltag 12:2026-12-05",
         "label": "Bundesliga Spieltag 12",
