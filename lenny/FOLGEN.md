@@ -6,6 +6,19 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 005 – Preview – 10.12.2026
+
+Samstag wie immer: kleines Zimmer, Döner, der Kumpel brüllt den Fernseher an; Lenny ist mit Einzel und 2er-Kombi auf Bundesliga Spieltag 13 dabei.
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261210_093306_eca549b3-dc80-4074-8383-eb6db7cbda6a.mp4)
+
+```text
+Saturday again. Same room, same doner. 🥙⚽
+#LennyZero – in with a single and a 2-fold on Bundesliga Spieltag 13. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
 ## Folge 004 – Result – 07.12.2026
 
 Frankfurt gewinnt 2-1, Lenny's Einzel geht auf (+16,80 EUR); Döner mit dem besten Kumpel.

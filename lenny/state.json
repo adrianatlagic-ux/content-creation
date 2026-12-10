@@ -1,8 +1,15 @@
 {
-  "episode": 4,
+  "episode": 5,
   "bankroll_eur": 66.8,
   "life_level": 1,
-  "open_bet": null,
+  "open_bet": {
+    "id": "bl:Spieltag 13:2026-12-12",
+    "label": "Bundesliga Spieltag 13",
+    "start": "2026-12-12T21:00:00+01:00",
+    "end": "2026-12-12T21:00:00+01:00",
+    "single_stake_eur": 20.04,
+    "combo_stake_eur": 13.36
+  },
   "results": [
     {
       "matchday": "bl:Spieltag 12:2026-12-05",
@@ -49,6 +56,20 @@
         "end": "2026-12-05T21:00:00+01:00",
         "single_stake_eur": 15.0,
         "combo_stake_eur": 10.0
+      }
+    },
+    {
+      "episode": 5,
+      "type": "preview",
+      "created_at": "2026-12-10T09:32:40.579565+00:00",
+      "bankroll_after_eur": 66.8,
+      "matchday": {
+        "id": "bl:Spieltag 13:2026-12-12",
+        "label": "Bundesliga Spieltag 13",
+        "start": "2026-12-12T21:00:00+01:00",
+        "end": "2026-12-12T21:00:00+01:00",
+        "single_stake_eur": 20.04,
+        "combo_stake_eur": 13.36
       }
     }
   ]
