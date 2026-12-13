@@ -6,6 +6,20 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 006 – Result – 13.12.2026
+
+Frankfurt – Gladbach endet 2-2, Lenny's Einzel (20,04 EUR) verliert; Döner mit dem besten Kumpel, Kontostand 46,76 EUR.
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261213_093306_f6d1e196-8d4f-4708-a49c-c25e1578f4bb.mp4)
+
+```text
+Same room, same doner. Frankfurt drew 2-2. The single is gone. 🥙⚽
+#LennyZero – still here, still going. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
+
 ## Folge 005 – Preview – 10.12.2026
 
 Samstag wie immer: kleines Zimmer, Döner, der Kumpel brüllt den Fernseher an; Lenny ist mit Einzel und 2er-Kombi auf Bundesliga Spieltag 13 dabei.

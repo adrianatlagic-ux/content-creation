@@ -1,0 +1,72 @@
+{
+  "episode": 6,
+  "brief": {
+    "episode": 6,
+    "created_at": "2026-12-13T09:32:34.417534+00:00",
+    "bankroll_before_eur": 66.8,
+    "mood": "rising",
+    "character": {
+      "name": "Lenny Zero",
+      "higgsfield_sheet_job_id": "d7ae9407-2600-41cd-bfe0-be54744abb04",
+      "elevenlabs_voice_id": "TyEmQqWqH0XsPfoD8663",
+      "language": "en",
+      "accent": "light German accent"
+    },
+    "type": "result",
+    "matchday": {
+      "id": "bl:Spieltag 13:2026-12-12",
+      "label": "Bundesliga Spieltag 13",
+      "start": "2026-12-12T21:00:00+01:00",
+      "end": "2026-12-12T21:00:00+01:00",
+      "single_stake_eur": 20.04,
+      "combo_stake_eur": 13.36
+    },
+    "bets": [
+      {
+        "kind": "single",
+        "match": "Borussia Monchengladbach - Eintracht Frankfurt",
+        "tip_text": "Eintracht Frankfurt to win",
+        "score": "2-2",
+        "odds": 2.27,
+        "stake_eur": 20.04,
+        "outcome": "loss",
+        "profit_eur": -20.04
+      }
+    ],
+    "profit_eur": -20.04,
+    "outcome": "loss",
+    "bankroll_after_eur": 46.76,
+    "mood_after": "shaken",
+    "life_stage_before": {
+      "min_eur": 40,
+      "name": "getting by",
+      "home": "small tidy flatshare room",
+      "transport": "bus and tram",
+      "outfit": "clean hoodie, new sneakers",
+      "food": "doner kebab",
+      "social": "his best mate",
+      "level": 1
+    },
+    "life_stage": {
+      "min_eur": 40,
+      "name": "getting by",
+      "home": "small tidy flatshare room",
+      "transport": "bus and tram",
+      "outfit": "clean hoodie, new sneakers",
+      "food": "doner kebab",
+      "social": "his best mate",
+      "level": 1
+    },
+    "life_change": "same"
+  },
+  "script": "Same room, same doner. Frankfurt drew two-two, so my single is gone. My mate just passed me his chilli sauce. Still here. Let's see what's next.",
+  "audio_url": "https://elevenlabs.io/app/flows/7SWK4fiPYugOprVfx5KX",
+  "audio_media_id": "abd56b11-c13a-4704-86bd-b9578726ce1e",
+  "video_job_id": "f6d1e196-8d4f-4708-a49c-c25e1578f4bb",
+  "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261213_093306_f6d1e196-8d4f-4708-a49c-c25e1578f4bb.mp4",
+  "credits": {
+    "video": 10,
+    "elevenlabs_speech": 72
+  },
+  "caption": "Same room, same doner. Frankfurt drew 2-2. The single is gone. 🥙⚽\n#LennyZero – still here, still going. goaliq.de\n#Bundesliga #AIinfluencer\nAI fiction · 18+ · not betting advice"
+}
