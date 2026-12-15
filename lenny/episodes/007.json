@@ -1,0 +1,49 @@
+{
+  "episode": 7,
+  "brief": {
+    "episode": 7,
+    "created_at": "2026-12-15T09:32:45.259606+00:00",
+    "bankroll_before_eur": 46.76,
+    "mood": "shaken",
+    "character": {
+      "name": "Lenny Zero",
+      "higgsfield_sheet_job_id": "d7ae9407-2600-41cd-bfe0-be54744abb04",
+      "elevenlabs_voice_id": "TyEmQqWqH0XsPfoD8663",
+      "language": "en",
+      "accent": "light German accent"
+    },
+    "type": "lifestyle",
+    "bankroll_after_eur": 46.76,
+    "note": "no matchday ahead (e.g. international break): a life episode that fits the mood",
+    "life_stage_before": {
+      "min_eur": 40,
+      "name": "getting by",
+      "home": "small tidy flatshare room",
+      "transport": "bus and tram",
+      "outfit": "clean hoodie, new sneakers",
+      "food": "doner kebab",
+      "social": "his best mate",
+      "level": 1
+    },
+    "life_stage": {
+      "min_eur": 40,
+      "name": "getting by",
+      "home": "small tidy flatshare room",
+      "transport": "bus and tram",
+      "outfit": "clean hoodie, new sneakers",
+      "food": "doner kebab",
+      "social": "his best mate",
+      "level": 1
+    },
+    "life_change": "same"
+  },
+  "script": "Forty-six euros left. Same little room, same doner. No football this week, so I finally cleaned my sneakers. My mate says: next week, we watch.",
+  "audio_url": "https://elevenlabs.io/app/flows/ICuE3h58a8XRNAGARvjB",
+  "video_job_id": "b8607847-48a1-41ea-a99e-7624771cff54",
+  "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261215_093319_b8607847-48a1-41ea-a99e-7624771cff54.mp4",
+  "credits": {
+    "video": 10,
+    "elevenlabs": 71.5
+  },
+  "caption": "Forty-six euros, same room, clean sneakers. 👟\n#LennyZero – quiet week, same plan. goaliq.de\n#Bundesliga #AIinfluencer\nAI fiction · 18+ · not betting advice"
+}

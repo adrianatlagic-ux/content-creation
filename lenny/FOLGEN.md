@@ -6,6 +6,20 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 007 – Lifestyle – 15.12.2026
+
+Kein Spieltag: Lenny, 46,76 EUR, gleiches Zimmer, gleicher Döner, putzt seine Sneaker.
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261215_093319_b8607847-48a1-41ea-a99e-7624771cff54.mp4)
+
+```text
+Forty-six euros, same room, clean sneakers. 👟
+#LennyZero – quiet week, same plan. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
+
 ## Folge 006 – Result – 13.12.2026
 
 Frankfurt – Gladbach endet 2-2, Lenny's Einzel (20,04 EUR) verliert; Döner mit dem besten Kumpel, Kontostand 46,76 EUR.
