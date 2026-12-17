@@ -6,6 +6,20 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 008 – Preview – 17.12.2026
+
+Gleiches Zimmer, gleicher Döner, der Kumpel brüllt den Spielplan an; Lenny ist mit Einzel und 2er-Kombi auf Bundesliga Spieltag 14 dabei (46,76 EUR).
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261217_093323_c8bc311b-7e94-4b20-9a4c-9ebb0c7365ee.mp4)
+
+```text
+Same room, same doner. Saturday is coming. 🥙⚽
+#LennyZero – in with a single and a 2-fold on Bundesliga Spieltag 14. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
+
 ## Folge 007 – Lifestyle – 15.12.2026
 
 Kein Spieltag: Lenny, 46,76 EUR, gleiches Zimmer, gleicher Döner, putzt seine Sneaker.

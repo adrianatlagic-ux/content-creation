@@ -1,8 +1,15 @@
 {
-  "episode": 7,
+  "episode": 8,
   "bankroll_eur": 46.76,
   "life_level": 1,
-  "open_bet": null,
+  "open_bet": {
+    "id": "bl:Spieltag 14:2026-12-19",
+    "label": "Bundesliga Spieltag 14",
+    "start": "2026-12-19T21:00:00+01:00",
+    "end": "2026-12-19T21:00:00+01:00",
+    "single_stake_eur": 14.03,
+    "combo_stake_eur": 9.35
+  },
   "results": [
     {
       "matchday": "bl:Spieltag 12:2026-12-05",
@@ -89,6 +96,20 @@
       "type": "lifestyle",
       "created_at": "2026-12-15T09:32:45.259606+00:00",
       "bankroll_after_eur": 46.76
+    },
+    {
+      "episode": 8,
+      "type": "preview",
+      "created_at": "2026-12-17T09:32:50.091194+00:00",
+      "bankroll_after_eur": 46.76,
+      "matchday": {
+        "id": "bl:Spieltag 14:2026-12-19",
+        "label": "Bundesliga Spieltag 14",
+        "start": "2026-12-19T21:00:00+01:00",
+        "end": "2026-12-19T21:00:00+01:00",
+        "single_stake_eur": 14.03,
+        "combo_stake_eur": 9.35
+      }
     }
   ]
 }
