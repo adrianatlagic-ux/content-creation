@@ -1,15 +1,8 @@
 {
-  "episode": 8,
-  "bankroll_eur": 46.76,
+  "episode": 9,
+  "bankroll_eur": 32.73,
   "life_level": 1,
-  "open_bet": {
-    "id": "bl:Spieltag 14:2026-12-19",
-    "label": "Bundesliga Spieltag 14",
-    "start": "2026-12-19T21:00:00+01:00",
-    "end": "2026-12-19T21:00:00+01:00",
-    "single_stake_eur": 14.03,
-    "combo_stake_eur": 9.35
-  },
+  "open_bet": null,
   "results": [
     {
       "matchday": "bl:Spieltag 12:2026-12-05",
@@ -20,6 +13,11 @@
       "matchday": "bl:Spieltag 13:2026-12-12",
       "outcome": "loss",
       "profit_eur": -20.04
+    },
+    {
+      "matchday": "bl:Spieltag 14:2026-12-19",
+      "outcome": "loss",
+      "profit_eur": -14.03
     }
   ],
   "episodes": [
@@ -102,6 +100,20 @@
       "type": "preview",
       "created_at": "2026-12-17T09:32:50.091194+00:00",
       "bankroll_after_eur": 46.76,
+      "matchday": {
+        "id": "bl:Spieltag 14:2026-12-19",
+        "label": "Bundesliga Spieltag 14",
+        "start": "2026-12-19T21:00:00+01:00",
+        "end": "2026-12-19T21:00:00+01:00",
+        "single_stake_eur": 14.03,
+        "combo_stake_eur": 9.35
+      }
+    },
+    {
+      "episode": 9,
+      "type": "result",
+      "created_at": "2026-12-21T09:32:48.711025+00:00",
+      "bankroll_after_eur": 32.73,
       "matchday": {
         "id": "bl:Spieltag 14:2026-12-19",
         "label": "Bundesliga Spieltag 14",

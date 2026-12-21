@@ -6,6 +6,20 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 009 – Result – 21.12.2026
+
+Gleiches Zimmer, Döner; der Dortmund-Tipp (nicht verlieren) ging 0:2 in Leipzig verloren, Bankroll 46,76 → 32,73 EUR; der Kumpel hat eine Idee.
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261221_093325_39ac3f14-52ef-430a-afbf-c37c882d0970.mp4)
+
+```text
+Doner again. The tip lost. 🥙
+#LennyZero – Dortmund not to lose, 2-0 Leipzig. Down to 32.73 EUR. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
+
 ## Folge 008 – Preview – 17.12.2026
 
 Gleiches Zimmer, gleicher Döner, der Kumpel brüllt den Spielplan an; Lenny ist mit Einzel und 2er-Kombi auf Bundesliga Spieltag 14 dabei (46,76 EUR).
