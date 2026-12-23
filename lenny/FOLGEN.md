@@ -6,6 +6,20 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 010 – Lifestyle – 23.12.2026
+
+Gleiches Zimmer, Döner, der Kumpel auf der Couch; kein Spieltag, Bankroll 32,73 EUR.
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261223_093314_f2001169-d6e9-4d90-be05-1f40b9856132.mp4)
+
+```text
+Thirty-two euros. Doner. Quiet week. 🥙
+#LennyZero – no matchday, same room, same mate. 32.73 EUR left. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
+
 ## Folge 009 – Result – 21.12.2026
 
 Gleiches Zimmer, Döner; der Dortmund-Tipp (nicht verlieren) ging 0:2 in Leipzig verloren, Bankroll 46,76 → 32,73 EUR; der Kumpel hat eine Idee.
