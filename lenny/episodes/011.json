@@ -1,0 +1,47 @@
+{
+  "brief": {
+    "episode": 11,
+    "created_at": "2026-12-30T09:32:42.806483+00:00",
+    "bankroll_before_eur": 32.73,
+    "mood": "rock_bottom",
+    "character": {
+      "name": "Lenny Zero",
+      "higgsfield_sheet_job_id": "d7ae9407-2600-41cd-bfe0-be54744abb04",
+      "elevenlabs_voice_id": "TyEmQqWqH0XsPfoD8663",
+      "language": "en",
+      "accent": "light German accent"
+    },
+    "type": "lifestyle",
+    "bankroll_after_eur": 32.73,
+    "note": "no matchday ahead (e.g. international break): a life episode that fits the mood",
+    "life_stage_before": {
+      "min_eur": 40,
+      "name": "getting by",
+      "home": "small tidy flatshare room",
+      "transport": "bus and tram",
+      "outfit": "clean hoodie, new sneakers",
+      "food": "doner kebab",
+      "social": "his best mate",
+      "level": 1
+    },
+    "life_stage": {
+      "min_eur": 40,
+      "name": "getting by",
+      "home": "small tidy flatshare room",
+      "transport": "bus and tram",
+      "outfit": "clean hoodie, new sneakers",
+      "food": "doner kebab",
+      "social": "his best mate",
+      "level": 1
+    },
+    "life_change": "same"
+  },
+  "script": "Last day of the year, and I'm still here. Same room, fresh sneakers, doner in hand. Thirty-two euros and a plan for next year. My mate says it'll be better.",
+  "audio_url": "elevenlabs flow KbZhJdK1RRcWocVLoIjS / generation xdMi3biCgX2ZJynzAsM7",
+  "video_job_id": "83e8a0a8-9b07-4bba-9a39-aedaa2c70691",
+  "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261230_093310_83e8a0a8-9b07-4bba-9a39-aedaa2c70691.mp4",
+  "credits": {
+    "video": 10,
+    "elevenlabs": 78
+  }
+}

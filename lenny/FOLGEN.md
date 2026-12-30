@@ -6,6 +6,20 @@ Neueste zuerst. Jede Folge: Video herunterladen (Link oder Higgsfield-Projekt
 
 <!-- Die Routine fügt neue Folgen direkt unter dieser Zeile ein. -->
 
+## Folge 011 – Lifestyle – 30.12.2026
+
+Gleiches Zimmer, Döner, Silvester-Girlande, der Kumpel auf der Couch; kein Spieltag, Bankroll 32,73 EUR, Vorsatz fürs neue Jahr.
+
+[Video ansehen / herunterladen](https://d8j0ntlcm91z4.cloudfront.net/user_3KBADBsZKhzQG62jC58xaz7NWWU/hf_20261230_093310_83e8a0a8-9b07-4bba-9a39-aedaa2c70691.mp4)
+
+```text
+Last day of the year. Still here. 🥙
+#LennyZero – same room, same mate, 32.73 EUR and a plan for next year. goaliq.de
+#Bundesliga #AIinfluencer
+AI fiction · 18+ · not betting advice
+```
+
+
 ## Folge 010 – Lifestyle – 23.12.2026
 
 Gleiches Zimmer, Döner, der Kumpel auf der Couch; kein Spieltag, Bankroll 32,73 EUR.
